@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./logo01.svg" width="133" alt="Tanmoy Mondal logo" />
+  <img src="./logo01.svg" width="333" alt="Tanmoy Mondal logo" />
 
   <h1>Tanmoy Mondal</h1>
 
